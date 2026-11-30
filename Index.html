@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>КОШМАРЫ В ФАБРИКЕ РОБОТОВ — Официальная страница игры</title>
+    <style>
+        body {
+            background-color: #070807;
+            color: #c8d1c8;
+            font-family: 'Courier New', Courier, monospace;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            transition: background-color 0.2s;
+        }
+        /* Эффект полос монитора охраны */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: repeating-linear-gradient(
+                0deg,
+                rgba(0, 0, 0, 0.25),
+                rgba(0, 0, 0, 0.25) 1px,
+                transparent 1px,
+                transparent 3px
+            );
+            pointer-events: none;
+            z-index: 100;
+        }
+        header {
+            background: radial-gradient(circle, #1f0505 0%, #070807 85%);
+            text-align: center;
+            padding: 90px 20px;
+            border-bottom: 2px solid #590000;
+        }
+        .cam-rec {
+            color: #ff2a2a;
+            font-weight: bold;
+            letter-spacing: 3px;
+            font-size: 14px;
+            animation: blink 1.5s infinite;
+        }
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.2; }
+        }
+        h1 {
+            font-size: 42px;
+            color: #e60000;
+            letter-spacing: 4px;
+            margin: 15px 0;
+            text-transform: uppercase;
+            text-shadow: 0 0 12px rgba(230, 0, 0, 0.6);
+        }
+        .tagline {
+            font-size: 18px;
+            color: #8f998f;
+            max-width: 650px;
+            margin: 0 auto;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 15px 35px;
+            background-color: #800000;
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            letter-spacing: 2px;
+            border: 1px solid #ff3333;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background-color: #cc0000;
+            box-shadow: 0 0 20px rgba(204, 0, 0, 0.8);
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 50px 20px;
+        }
+        h2 {
+            color: #e60000;
+            border-left: 4px solid #e60000;
+            padding-left: 15px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .story-box {
+            background: #0e100e;
+            border: 1px solid #262b26;
+            padding: 25px;
+            margin-top: 20px;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .card {
+            background-color: #0e100e;
+            border: 1px solid #262b26;
+            padding: 20px;
+        }
+        .card h3 {
+            color: #4dff4d;
+            margin-top: 0;
+            font-size: 18px;
+        }
+        .danger {
+            color: #ff3333 !important;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .screenshot {
+            height: 160px;
+            background-color: #111411;
+            border: 1px dashed #3d473d;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #6b7a6b;
+            text-align: center;
+            padding: 10px;
+        }
+        #glitch-msg {
+            display: none;
+            margin-top: 20px;
+            padding: 15px;
+            background: #2b0000;
+            border: 1px solid #ff0000;
+            color: #ffcccc;
+            text-align: center;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: #040504;
+            border-top: 1px solid #1a1f1a;
+            color: #556155;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="cam-rec">● REC | CAM_01 — ЦЕХ СБОРКИ</div>
+        <h1>КОШМАРЫ В ФАБРИКЕ РОБОТОВ</h1>
+        <p class="tagline">Пять ночных смен за пультом охраны. Главное — дожить до 6:00... и суметь проснуться.</p>
+        <a href="#story" class="btn">ОТКРЫТЬ АРХИВ</a>
+    </header>
+
+    <div class="container" id="story">
+        <h2>О чем игра</h2>
+        <div class="story-box">
+            <p>
+                Вы устроились ночным охранником на закрытую фабрику по производству аниматроников. Обычная рутина: следить за тёмными цехами по камерам и не пускать посторонних.
+            </p>
+            <p>
+                Но в первую же ночь дверь вашего офиса распахивается. Увидев в темноте изуродованного робота, вы теряете сознание от ужаса. Очнувшись на холодном полу, вы в последнюю секунду спасаетесь от его стальных челюстей. Теперь ваша единственная задача — пережить все 5 ночей.
+            </p>
+            <p style="color: #888; font-style: italic;">
+                * Но наступит ли утро на самом деле?
+            </p>
+        </div>
+
+        <h2 style="margin-top: 50px;">Особенности «Кошмаров в фабрике роботов»</h2>
+        <div class="features">
+            <div class="card">
+                <h3>2D-Хоррор в духе FNAF</h3>
+                <p>Классическое напряжение ночных смен: следите за камерами, контролируйте двери и вслушивайтесь в каждый шорох.</p>
+            </div>
+            <div class="card">
+                <h3>Комикс-катсцены</h3>
+                <p>Сюжет подаётся через мрачные рисованные комиксы между сменами, шаг за шагом раскрывая тайну этого места.</p>
+            </div>
+            <div class="card">
+                <h3 class="danger">Обманчивая реальность</h3>
+                <p>Дожить до 6 утра на пятой ночи — ещё не значит спастись. Финал заставит взглянуть на всю игру иначе.</p>
+            </div>
+        </div>
+
+        <h2 style="margin-top: 50px;">Материалы дела (Скриншоты и Комикс)</h2>
+        <div class="gallery">
+            <div class="screenshot">[ Кадр 1: Офис охранника ]</div>
+            <div class="screenshot">[ Кадр 2: Страница из комикса ]</div>
+            <div class="screenshot">[ Кадр 3: Аниматроник в коридоре ]</div>
+        </div>
+
+        <div style="text-align: center; margin-top: 40px;">
+            <button class="btn" style="background: #1a1f1a; border-color: #4dff4d; color: #4dff4d;" onclick="showHint()">ПРОВЕРИТЬ СТАТУС ОХРАННИКА</button>
+            <div id="glitch-msg">ОШИБКА: ОБЪЕКТ БЕЗ СОЗНАНИЯ С 00:14 ПЕРВОЙ НОЧИ. КОШМАР ЕЩЁ НЕ ЗАКОНЧИЛСЯ.</div>
+        </div>
+    </div>
+
+    <footer>
+        <p>«Кошмары в фабрике роботов» | Жанр: 2D Survival Horror | Статус: В разработке (2026)</p>
+    </footer>
+
+    <script>
+        function showHint() {
+            document.getElementById('glitch-msg').style.display = 'block';
+            document.body.style.backgroundColor = '#1c0000';
+            setTimeout(() => {
+                document.body.style.backgroundColor = '#070807';
+            }, 200);
+        }
+    </script>
+
+</body>
+</html>
